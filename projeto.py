@@ -18,8 +18,8 @@ print("Bem-vindo a ilha dos cogumelos e apenas suas escolhas lhe farao sair da a
 fase1 = input("Voce esta em uma floresta, a sua frente tem um caminho e a sua direita tem um rio, qual caminho voce escolhe? (caminho/ rio)\n")
 if fase1 == "caminho":
     print("Voce seguiu o caminho e encontrou um cogumelo, voce comeu ele e se transformou em um sapo")
-    fase2 = input("Voce esta perdido e agora é um sapo, voce se desespera ou mantem a calma e vai atras da saida? (desesperar/manter calma)\n")
-    if fase2 == "manter calma":
+    fase2 = input("Voce esta perdido e agora é um sapo, voce se desespera ou mantem a calma e vai atras da saida? (desesperar/manter a calma)\n")
+    if fase2 == "manter a calma":
         print("Voce manteve a calma e encontrou um caminho para varias portas")
         fase3 = input("Voce tem 3 portas, uma vermelha, uma azul e uma verde, qual porta voce escolhe? (vermelha/azul/verde)\n")
         if fase3 == "verde":
